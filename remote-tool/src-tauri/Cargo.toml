@@ -1,0 +1,30 @@
+[package]
+name = "remote-tool"
+version = "2.0.0"
+description = "Windows remote desktop connection manager"
+authors = ["you"]
+edition = "2021"
+default-run = "remote-tool"
+
+[[bin]]
+name = "remote-tool"
+path = "src/main.rs"
+
+[lib]
+name = "remote_tool_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "import-cli"
+path = "src/bin/import_cli.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+regex = "1"

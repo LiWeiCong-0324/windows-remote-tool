@@ -1,0 +1,20 @@
+# 构建产物
+*.exe
+remote-tool/dist/
+remote-tool/src-tauri/target/
+
+# 依赖
+remote-tool/node_modules/
+
+# 本地数据（含服务器凭据，切勿提交）
+data/connections.json
+data/*.txt
+config.ini
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.tsbuildinfo
+*.log
+Thumbs.db
+Desktop.ini

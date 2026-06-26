@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "current_category": 0,
+  "tool_paths": {
+    "xshell": "",
+    "xftp": "",
+    "radmin": ""
+  },
+  "categories": [
+    {
+      "name": "默认",
+      "connections": [
+        {
+          "name": "示例服务器",
+          "host": "192.168.1.100",
+          "port": 3389,
+          "username": "YWRtaW4=",
+          "password": "",
+          "conn_type": "rdp",
+          "remark": "username 为 Base64 编码，首次使用请复制本文件为 connections.json 后修改"
+        }
+      ]
+    }
+  ]
+}
